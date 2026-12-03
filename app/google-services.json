@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "614120047355",
+    "project_id": "hostelfix1",
+    "storage_bucket": "hostelfix1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:614120047355:android:2df2b2ef2c9218f288265e",
+        "android_client_info": {
+          "package_name": "com.hostelfix.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGJiqOq4N1l91NSE4zqL7yqxO7AiMSais"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
